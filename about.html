@@ -1,136 +1,21 @@
-  <!DOCTYPE html><html lang="en">
+<!DOCTYPE html><html lang="hi">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">  <title>About Yuvraj — Yuvraj Ki Lekhini</title>  <meta name="description" content="Learn about Yuvraj, creator of Yuvraj Ki Lekhini — a personal platform for original Hindi and Hinglish shayari, poems and heartfelt words.">  <meta name="author" content="Yuvraj">  <link rel="icon" type="image/png" href="logo.png">  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      min-height: 100vh;
-      font-family: Georgia, "Times New Roman", serif;
-      color: #f5f5f5;
-      background:
-        radial-gradient(circle at 20% 20%, rgba(90,70,150,.25), transparent 30%),
-        radial-gradient(circle at 80% 70%, rgba(30,90,140,.20), transparent 30%),
-        #050507;
-      padding: 25px 15px;
-    }
-
-    .container {
-      max-width: 850px;
-      margin: auto;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 25px;
-      color: #ddd;
-      text-decoration: none;
-      font-family: Arial, sans-serif;
-      font-size: 15px;
-    }
-
-    .back:hover {
-      color: white;
-    }
-
-    .card {
-      background: rgba(15,15,20,.82);
-      border: 1px solid rgba(255,255,255,.12);
-      border-radius: 22px;
-      padding: 35px 25px;
-      box-shadow: 0 15px 50px rgba(0,0,0,.45);
-      backdrop-filter: blur(12px);
-    }
-
-    .logo {
-      width: 90px;
-      height: 90px;
-      object-fit: contain;
-      display: block;
-      margin: 0 auto 18px;
-      border-radius: 20px;
-    }
-
-    h1 {
-      text-align: center;
-      font-size: 34px;
-      margin-bottom: 8px;
-    }
-
-    .tagline {
-      text-align: center;
-      color: #aaa;
-      font-family: Arial, sans-serif;
-      margin-bottom: 35px;
-    }
-
-    h2 {
-      font-size: 24px;
-      margin: 28px 0 12px;
-    }
-
-    p {
-      color: #d5d5d5;
-      line-height: 1.8;
-      font-size: 17px;
-    }
-
-    .quote {
-      margin: 25px 0;
-      padding: 20px;
-      border-left: 3px solid #aaa;
-      background: rgba(255,255,255,.04);
-      color: #eee;
-      font-style: italic;
-      line-height: 1.7;
-    }
-
-    .links {
-      margin-top: 25px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .links a {
-      text-decoration: none;
-      color: white;
-      background: rgba(255,255,255,.08);
-      border: 1px solid rgba(255,255,255,.12);
-      padding: 11px 17px;
-      border-radius: 12px;
-      font-family: Arial, sans-serif;
-    }
-
-    .links a:hover {
-      background: rgba(255,255,255,.15);
-    }
-
-    footer {
-      text-align: center;
-      margin-top: 30px;
-      color: #777;
-      font-family: Arial, sans-serif;
-      font-size: 13px;
-    }
-
-    @media (max-width: 600px) {
-      .card {
-        padding: 28px 20px;
-      }
-
-      h1 {
-        font-size: 28px;
-      }
-
-      p {
-        font-size: 16px;
-      }
-    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    :root{--gold:#d7b778;--gold2:#f0d9a6;--muted:#aaa;--panel:rgba(18,18,23,.88)}
+    body{min-height:100vh;font-family:Georgia,"Times New Roman",serif;color:#f5f1e9;background:radial-gradient(ellipse at 15% 5%,rgba(132,94,42,.18),transparent 34%),radial-gradient(ellipse at 90% 65%,rgba(57,65,105,.18),transparent 36%),#070709;padding:26px 16px}
+    .container{max-width:920px;margin:auto}.back{display:inline-block;margin:0 0 22px;color:#d8c8a8;text-decoration:none;font:14px Arial,sans-serif}.back:hover{color:#fff}
+    .card{background:var(--panel);border:1px solid rgba(215,183,120,.22);border-radius:24px;padding:clamp(22px,5vw,48px);box-shadow:0 24px 70px rgba(0,0,0,.48);backdrop-filter:blur(14px)}
+    .logo{width:78px;height:78px;object-fit:contain;display:block;margin:0 auto 15px;border-radius:18px}.eyebrow{text-align:center;color:var(--gold);font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;margin-bottom:12px}
+    h1{text-align:center;font-size:clamp(34px,6vw,48px);letter-spacing:.4px;margin-bottom:8px;color:#f5e8cf}.tagline{text-align:center;color:#bcb7ae;font:15px Arial,sans-serif;margin-bottom:25px}
+    .photo-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:620px;margin:0 auto 28px}.photo-frame{overflow:hidden;border:1px solid rgba(215,183,120,.3);border-radius:18px;background:#111}.photo-frame img{display:block;width:100%;height:clamp(190px,36vw,330px);object-fit:cover}.photo-caption{text-align:center;color:#cbb78f;font:12px Arial,sans-serif;letter-spacing:1px;padding:10px}
+    .intro-line{text-align:center;color:#d9c49d;font-style:italic;font-size:17px;margin:0 auto 32px;max-width:650px;line-height:1.7}
+    h2{font-size:22px;color:var(--gold2);margin:30px 0 12px;padding-bottom:9px;border-bottom:1px solid rgba(215,183,120,.18)}
+    p{color:#d2d0cb;line-height:1.9;font-size:16px;white-space:normal}.quote{margin:20px 0;padding:18px 20px;border-left:3px solid var(--gold);background:rgba(215,183,120,.07);color:#f0dfbd;font-style:italic;line-height:1.8;border-radius:0 12px 12px 0}
+    .links{margin-top:28px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.links a{color:#f2e5ca;background:rgba(215,183,120,.08);border:1px solid rgba(215,183,120,.3);padding:12px 18px;border-radius:12px;text-decoration:none;font:14px Arial,sans-serif;transition:.2s}.links a:hover{background:rgba(215,183,120,.18);transform:translateY(-2px)}
+    footer{text-align:center;margin:24px auto 0;color:#777;font:12px Arial,sans-serif;letter-spacing:.3px}
+    @media(max-width:520px){body{padding:18px 11px}.card{border-radius:19px}.photo-gallery{gap:10px}.photo-frame img{height:210px}p{font-size:15px}h2{font-size:20px}}
   </style>  <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -139,7 +24,10 @@
       "@type": "Person",
       "name": "Yuvraj",
       "url": "https://yuvrajkilekhini.github.io/about.html",
-      "image": "https://yuvrajkilekhini.github.io/logo.png",
+      "image": [
+        "https://yuvrajkilekhini.github.io/yuvraj-profile.jpg",
+        "https://yuvrajkilekhini.github.io/yuvraj-photo2.jpg"
+      ],
       "description": "Creator of Yuvraj Ki Lekhini, a personal platform for original Hindi and Hinglish shayari and poems.",
       "sameAs": [
         "https://www.instagram.com/yuvrajkilekhini/"
@@ -156,13 +44,22 @@
     alt="Yuvraj Ki Lekhini logo"
   >
 
-  <h1>Yuvraj</h1>
+  <div class="eyebrow">A PERSONAL JOURNEY</div>
+  <h1>Yuvraj Singh</h1>
+  <div class="tagline">Creator of Yuvraj Ki Lekhini</div>
 
-  <div class="tagline">
-    Creator & Writer — Yuvraj Ki Lekhini
+  <div class="photo-gallery" aria-label="Photographs of Yuvraj Singh">
+    <div class="photo-frame">
+      <img src="yuvraj-profile.jpg" alt="Yuvraj Singh — portrait" loading="eager">
+      <div class="photo-caption">YUVRAJ SINGH</div>
+    </div>
+    <div class="photo-frame">
+      <img src="yuvraj-photo2.jpg" alt="Yuvraj Singh — photograph" loading="lazy">
+      <div class="photo-caption">A GLIMPSE OF MY JOURNEY</div>
+    </div>
   </div>
-
-  <h1>◽About Yuvraj◽</h1>
+  <div class="intro-line">“Alfaaz jo dil se nikle.”</div>
+  <div class="eyebrow">ABOUT ME</div>
 
  <h2>Yuvraj Singh — Jeevani</h2>
    <p>Yuvraj Singh Uttar Pradesh ke Shahjahanpur jile ke Powayan ke rehne wale ek yuva aur ubharte hue rachnakar hain. Unka janm 29 August 2009 ko hua. Unhe shabdon ke saath samay bitana, apne vicharon ko likhna aur apni bhavnaon ko alfaazon ka roop dena pasand hai.
@@ -199,10 +96,7 @@ Unke liye "Yuvraj Ki Lekhini" sirf ek naam nahi, balki us safar ka ek hissa hai 
 Aur shayad Yuvraj ki sabse sahi pehchan bhi yahi hai—
 "Na main lekhak hoon, na kavi hoon, na shayar hoon; bas apne dil ki baaton ko alfaaz dene ki koshish kar raha hoon."
 Yahi koshish unki writing ki shuruaat hai, aur yahi unki "Yuvraj Ki Lekhini" ki kahani bhi.</p>
-
-
-  
-  <h2>Yuvraj Ki Lekhini</h2>
+<h2>Yuvraj Ki Lekhini</h2>
 
   <p>
     Yuvraj Ki Lekhini is a personal collection of shayari and poems
